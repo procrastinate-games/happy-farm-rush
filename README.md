@@ -86,4 +86,4 @@ The farm uses a display-density canvas and higher-resolution vector rasterizatio
 
 ## Play more browser games
 
-Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
+[Play Happy Farm Rush](https://procrastinate.games/games/happy-farm-rush/) and browse the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
