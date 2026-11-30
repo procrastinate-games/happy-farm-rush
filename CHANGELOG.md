@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 — 2026-11-30
+
+- Clarify the catalog description and supported controls; add verified gameplay tags for more relevant recommendations.
+
+
 ## 1.0.2 — 2026-11-15
 
 - Farm artwork now uses higher-resolution textures on large and dense displays.

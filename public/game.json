@@ -2,7 +2,7 @@
   "slug": "happy-farm-rush",
   "title": "Happy Farm Rush",
   "shortDescription": "Grow grass, gather goods, and keep the farm in one piece.",
-  "description": "Keep a busy farm running through twenty campaign days. Feed geese, collect produce, run workshops, and send goods to market. Keep an eye out for bears. They were not invited.",
+  "description": "Keep a busy farm running through twenty campaign days. Feed geese, collect produce, run workshops, and send goods to market. Keep an eye out for bears. They were not invited. Fans of farm-management games like Farm Frenzy can settle into a familiar rhythm of feeding animals, processing goods and meeting timed goals in this independent farm game.",
   "seoTitle": "Happy Farm Rush – Free Farm Management Game",
   "seoDescription": "Looking for games like Farm Frenzy? Feed geese, collect produce, run workshops and sell goods across 20 campaign days in this free browser game.",
   "coverAlt": "Happy Farm Rush gameplay showing a green pasture, animals, workshops, and a delivery truck",
@@ -25,5 +25,11 @@
   "dimension": "2D",
   "featured": false,
   "showSource": false,
-  "startQuery": "?lang=en"
+  "startQuery": "?lang=en",
+  "mechanics": [
+    "production-chains",
+    "time-management",
+    "resource-management"
+  ],
+  "lastModified": "2026-11-30"
 }
