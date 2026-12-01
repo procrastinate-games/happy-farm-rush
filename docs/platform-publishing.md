@@ -6,4 +6,4 @@ Push main to run the shared [procrastinate-games/game-publisher](https://github.
 
 Cloudflare and portal notification credentials come from organization Actions secrets. No per-game token setup is needed. New games start from procrastinate-games/game-template. Never put secrets in code or logs.
 
-Player save keys and formats, the Worker name, and the workers.dev origin are preserved. Do not rename storage keys during platform maintenance. Read AGENTS.md before changing the game.
+The public address is <https://happy-farm-rush.procrastinate.games/>. Progress and settings start fresh there. The previous address, https://pg-happy-farm-rush.register-c02.workers.dev/, still serves the same release and keeps the saves and settings made there. Player save keys and formats and the Worker name are unchanged. Do not rename storage keys during platform maintenance. Read AGENTS.md before changing the game.
